@@ -59,4 +59,4 @@ jobs:
           password: ${{ secrets.FTP_CONTRASENA }}
           protocol: ftps
           local-dir: ./paquete/
-          server-dir: ./
+          server-dir: public_html/
